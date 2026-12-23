@@ -1,0 +1,9 @@
+{
+  "name": "bigin-copilot-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome native-messaging host that starts Bigin Pilot servers for the extension.",
+  "type": "module",
+  "engines": { "node": ">=18.3" },
+  "scripts": { "test": "node --test --test-force-exit test/launcher.test.js" }
+}

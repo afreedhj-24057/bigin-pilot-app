@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "channel": "production",
+  "status": "published",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "releaseDate": "2026-12-22T00:00:00.000Z",
+  "updateType": "optional",
+  "minimumSupportedVersion": null,
+  "releaseNotes": [
+    "First release of Bigin Pilot.",
+    "Chat with Claude Code from the side panel, with saved chat history you can resume.",
+    "Pick elements on the page and ask for changes; changes are shown in the Changes tab.",
+    "Permission modes: Manual, Accept edits, Plan and Auto.",
+    "Light, Dark and System themes, and a choice of side panel or window."
+  ],
+  "asset": {
+    "fileName": "Bigin-Pilot-1.0.0.zip",
+    "downloadUrl": "https://github.com/afreedhj-24057/bigin-pilot-app/releases/download/v1.0.0/Bigin-Pilot-1.0.0.zip",
+    "sha256": "cc41169f280a56f9ed043e599bda17106b17f4a5a2d1d233afb66194ab5456bc",
+    "size": 201254
+  }
+}

@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+
+# Created by the updater on a user's machine
+.previous/
+.update-stage/
+
+# Release zips are attached to GitHub releases, not kept in git (updates/production.json is)
+updates/*.zip

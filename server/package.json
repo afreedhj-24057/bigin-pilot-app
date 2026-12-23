@@ -1,0 +1,10 @@
+{
+  "name": "bigin-copilot-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local server for Bigin Pilot: drives the Claude Code CLI inside a BiginClient checkout.",
+  "type": "module",
+  "engines": { "node": ">=18.3" },
+  "bin": { "copilot-server": "bin/copilot.js" },
+  "scripts": { "test": "node --test --test-force-exit test/server.test.js test/extension-chat.test.js test/page-match.test.js test/page-tools.test.js test/git.test.js test/changes.test.js test/markdown.test.js test/history.test.js" }
+}

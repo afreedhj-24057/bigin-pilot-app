@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Bigin Pilot",
+  "version": "1.0.0",
+  "description": "Click elements on a running BiginClient screen, edit them, and send the changes to Claude.",
+  "minimum_chrome_version": "114",
+  "icons": {
+    "16": "images/icon-16.png",
+    "32": "images/icon-32.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  },
+  "action": {
+    "default_title": "Open Bigin Pilot",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "32": "images/icon-32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+L"
+      }
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "nativeMessaging",
+    "scripting",
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwloYjNb/1Uvc3iUznMer51iItX1UdtWHTK+J18J5JYqHhwoq/DFyg62ZlRKZooGkWGJhhQTI8zPu8Y5jOqcGnIxGR9Aygq5yNOv2IvFW5Ee2n0gDeoa58cuG7Ygrzzraw/ec83Qcuif9KlLH8KSOaRf+Vm6OT/mCE6kcSY/o4wkXaM/BwdwaJzKXEC7r4o8Csxkhq4LE+lYt65BmAdfiiNO8cMQxtwsnGMWFDPNseCZ45XhaAnZYSG7OAgqk3CyPRV52nUYTQPW4OfLdeZg8Spu0bGH5DwXNJEDuubDaXORKiJm7CTmXvzsSf2HCxXQwpibKR5KNEovu2zqoX6xtgwIDAQAB"
+}
